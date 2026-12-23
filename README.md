@@ -1,8 +1,8 @@
 # GPSR 路由协议 MATLAB 仿真
 
-GPSR（Greedy Perimeter Stateless Routing，贪婪周界无状态路由）的可视化仿真，包含贪婪转发、Gabriel 图平面化和周界转发。
+**中文** | [English](README.en.md)
 
-*An interactive MATLAB simulator of the GPSR geographic routing protocol: greedy forwarding, Gabriel-graph planarization and perimeter (right-hand rule) recovery.*
+GPSR（Greedy Perimeter Stateless Routing，贪婪周界无状态路由）的可视化仿真，包含贪婪转发、Gabriel 图平面化和周界转发。
 
 ![界面截图](docs/screenshot.png)
 
